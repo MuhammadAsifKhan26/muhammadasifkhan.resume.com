@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Asif Khan | Political Science Lecturer &amp; Project Manager</title>
+  <meta name="description" content="Portfolio of Muhammad Asif Khan — Political Science Lecturer, Project Manager & Research Analyst, and Community Development Leader based in Bannu, Khyber Pakhtunkhwa, Pakistan.">
+
+  <!-- ================= GOOGLE FONTS ================= -->
+  <!-- Poppins: body / UI text  |  Playfair Display: headings, adds academic gravitas -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ================= FONT AWESOME ICONS ================= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- ================= CUSTOM STYLESHEET ================= -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       CSS-ONLY LOADING SCREEN
+       Fades out automatically ~1.8s after page load. No JS used.
+  ========================================================== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__seal">
+      <span class="loader__seal-ring"></span>
+      <span class="loader__seal-initials">MAK</span>
+    </div>
+    <p class="loader__text">Preparing Portfolio…</p>
+  </div>
+
+  <!-- Top anchor target used by the "scroll to top" button -->
+  <span id="top"></span>
+
+  <!-- =========================================================
+       HEADER / STICKY NAVIGATION
+       EDIT: change nav links/labels here if you rename sections
+  ========================================================== -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="#top" class="navbar__brand">
+        <span class="navbar__brand-mark">MAK</span>
+        <span class="navbar__brand-text">Muhammad&nbsp;Asif&nbsp;Khan</span>
+      </a>
+
+      <!-- Pure-CSS mobile menu toggle (checkbox hack, no JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation menu">
+        <span></span>
+      </label>
+
+      <ul class="navbar__menu">
+        <li><a href="#home" class="navbar__link">Home</a></li>
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#skills" class="navbar__link">Skills</a></li>
+        <li><a href="#experience" class="navbar__link">Experience</a></li>
+        <li><a href="#education" class="navbar__link">Education</a></li>
+        <li><a href="#certifications" class="navbar__link">Certifications</a></li>
+        <li><a href="#projects" class="navbar__link">Initiatives</a></li>
+        <li><a href="#achievements" class="navbar__link">Achievements</a></li>
+        <li><a href="#services" class="navbar__link">Services</a></li>
+        <li><a href="#contact" class="navbar__link navbar__link--cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         1. HERO SECTION
+         EDIT: name, title, intro text, CTA links, profile image
+    ========================================================== -->
+    <section id="home" class="hero">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__container">
+        <div class="hero__text fade-in-up">
+          <p class="hero__eyebrow">Political Science Lecturer &amp; Project Manager</p>
+          <h1 class="hero__name">Muhammad&nbsp;Asif&nbsp;Khan</h1>
+          <p class="hero__role">Educator&nbsp;•&nbsp;Research Analyst&nbsp;•&nbsp;Community Development Leader</p>
+          <p class="hero__intro">
+            Results-driven Political Science lecturer and project manager with hands-on experience in
+            higher-education teaching, research, and community-development programming across
+            Khyber Pakhtunkhwa. Skilled at translating academic insight into actionable social impact
+            through curriculum delivery, donor-facing reporting, and grassroots mobilization.
+          </p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary">
+              <span>Get In Touch</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <!-- EDIT: point this to your actual CV PDF file -->
+            <a href="#" class="btn btn--outline">
+              <i class="fa-solid fa-download"></i>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <ul class="hero__meta">
+            <li><i class="fa-solid fa-location-dot"></i> Bannu, Khyber Pakhtunkhwa, Pakistan</li>
+            <li><i class="fa-solid fa-language"></i> Urdu&nbsp;/&nbsp;Pashto&nbsp;/&nbsp;English</li>
+          </ul>
+        </div>
+
+        <div class="hero__portrait fade-in-up">
+          <div class="hero__portrait-ring"></div>
+          <!-- EDIT: replace this placeholder with <img src="your-photo.jpg" alt="Muhammad Asif Khan"> -->
+          <div class="hero__portrait-placeholder" role="img" aria-label="Profile photo placeholder">
+            <i class="fa-solid fa-user-graduate"></i>
+            <span>Replace with your photo</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero__scroll-cue" aria-label="Scroll to About section">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ME
+         EDIT: personal summary and quick-fact list
+    ========================================================== -->
+    <section id="about" class="section about">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">About Me</p>
+        <h2 class="section__title fade-in-up">A Bridge Between the Classroom and the Community</h2>
+
+        <div class="about__grid">
+          <div class="about__text fade-in-up">
+            <p>
+              I am a Political Science lecturer based in Bannu, Khyber Pakhtunkhwa, currently teaching at
+              Government Degree College&nbsp;#2 and the University of Science &amp; Technology, Bannu. Alongside
+              teaching, I work as a Project Manager &amp; Research Analyst with Pak Charity, where I lead
+              planning and reporting for vocational and humanitarian programmes and prepare donor-facing
+              research and presentations.
+            </p>
+            <p>
+              Outside the classroom, I volunteer as an organizer and speaker on digital literacy, peace-building,
+              and climate-awareness campaigns across Bannu City — work that reflects my belief that academic
+              research should translate into visible, on-the-ground community impact.
+            </p>
+            <div class="about__facts">
+              <div class="about__fact">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <div>
+                  <strong>Current Focus</strong>
+                  <span>Undergraduate Political Science teaching &amp; NGO programme research</span>
+                </div>
+              </div>
+              <div class="about__fact">
+                <i class="fa-solid fa-people-group"></i>
+                <div>
+                  <strong>Community Work</strong>
+                  <span>Volunteer organizer for civic, peace &amp; climate-awareness campaigns</span>
+                </div>
+              </div>
+              <div class="about__fact">
+                <i class="fa-solid fa-envelope-open-text"></i>
+                <div>
+                  <strong>Open To</strong>
+                  <span>Research, teaching &amp; programme-management collaborations</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__stats fade-in-up">
+            <div class="stat-card">
+              <span class="stat-card__number">3+</span>
+              <span class="stat-card__label">Years in Higher-Education Teaching</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__number">3</span>
+              <span class="stat-card__label">Institutions Served</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__number">3</span>
+              <span class="stat-card__label">Community Campaigns Led</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-card__number">3</span>
+              <span class="stat-card__label">Languages Spoken</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SKILLS (Technical/Professional + Soft + Languages)
+         EDIT: adjust skill names and data-percent values (0-100)
+    ========================================================== -->
+    <section id="skills" class="section skills">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">What I Bring</p>
+        <h2 class="section__title fade-in-up">Skills &amp; Competencies</h2>
+
+        <div class="skills__grid">
+          <div class="skills__col fade-in-up">
+            <h3 class="skills__col-title"><i class="fa-solid fa-book-open"></i> Academic &amp; Professional Skills</h3>
+
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Teaching &amp; Curriculum Development</span><span>95%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:95%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Research, Analysis &amp; Academic Writing</span><span>92%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:92%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>NGO &amp; Government Liaison</span><span>88%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:88%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Bilingual Report Writing (Urdu/English)</span><span>90%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:90%"></div></div>
+            </div>
+          </div>
+
+          <div class="skills__col fade-in-up">
+            <h3 class="skills__col-title"><i class="fa-solid fa-handshake-angle"></i> Leadership &amp; Interpersonal Skills</h3>
+
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Community Mobilization &amp; Outreach</span><span>93%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:93%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Volunteer &amp; Team Leadership</span><span>90%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:90%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Conflict Resolution &amp; Peace Building</span><span>85%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:85%"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head"><span>Public Speaking &amp; Facilitation</span><span>94%</span></div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" style="--target:94%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="languages fade-in-up">
+          <h3 class="skills__col-title"><i class="fa-solid fa-language"></i> Languages</h3>
+          <div class="languages__grid">
+            <div class="language-chip">
+              <span class="language-chip__ring" style="--target:100%"><span>Urdu</span></span>
+              <span class="language-chip__label">Native</span>
+            </div>
+            <div class="language-chip">
+              <span class="language-chip__ring" style="--target:100%"><span>Pashto</span></span>
+              <span class="language-chip__label">Native</span>
+            </div>
+            <div class="language-chip">
+              <span class="language-chip__ring" style="--target:90%"><span>English</span></span>
+              <span class="language-chip__label">Professional Fluency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. EXPERIENCE (Timeline)
+         EDIT: add/remove <div class="timeline__item"> blocks
+    ========================================================== -->
+    <section id="experience" class="section experience">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Career Path</p>
+        <h2 class="section__title fade-in-up">Professional Experience</h2>
+
+        <div class="timeline">
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Fall 2025 – 2026</span>
+              <h3 class="timeline__title">Visiting Lecturer — Political Science</h3>
+              <p class="timeline__org"><i class="fa-solid fa-building-columns"></i> Government Degree College #2, Bannu</p>
+              <ul class="timeline__list">
+                <li>Deliver undergraduate lectures; design lesson plans aligned with HEC standards.</li>
+                <li>Mentor students on research methodology and academic writing.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Spring 2024 – Fall 2025</span>
+              <h3 class="timeline__title">Visiting Lecturer — Political Science</h3>
+              <p class="timeline__org"><i class="fa-solid fa-building-columns"></i> University of Science &amp; Technology, Bannu</p>
+              <ul class="timeline__list">
+                <li>Taught core and elective Political Science courses to undergraduate cohorts.</li>
+                <li>Developed assessment rubrics and supported departmental research initiatives.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">Ongoing Affiliation</span>
+              <h3 class="timeline__title">Project Manager &amp; Research Analyst</h3>
+              <p class="timeline__org"><i class="fa-solid fa-hands-holding-circle"></i> Pak Charity, Islamabad</p>
+              <ul class="timeline__list">
+                <li>Lead planning and reporting for vocational and humanitarian programmes.</li>
+                <li>Conduct research and prepare donor-facing presentations and profiles.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">September 2023 – July 2024</span>
+              <h3 class="timeline__title">SST General (Secondary School Teacher)</h3>
+              <p class="timeline__org"><i class="fa-solid fa-school"></i> Qauid-e-Azam School &amp; College, Bannu</p>
+              <ul class="timeline__list">
+                <li>Taught general secondary curriculum and supported student academic development.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. EDUCATION (Timeline)
+         EDIT: add/remove entries as needed
+    ========================================================== -->
+    <section id="education" class="section education">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Academic Background</p>
+        <h2 class="section__title fade-in-up">Education</h2>
+
+        <div class="timeline">
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2019 – 2023 &nbsp;•&nbsp; CGPA 3.48</span>
+              <h3 class="timeline__title">BS Political Science</h3>
+              <p class="timeline__org"><i class="fa-solid fa-graduation-cap"></i> University of Science &amp; Technology, Bannu</p>
+            </div>
+          </div>
+
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2019 &nbsp;•&nbsp; 77%</span>
+              <h3 class="timeline__title">HSSC (Pre-Medical)</h3>
+              <p class="timeline__org"><i class="fa-solid fa-graduation-cap"></i> GPGC Bannu</p>
+            </div>
+          </div>
+
+          <div class="timeline__item fade-in-up">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2017 &nbsp;•&nbsp; 88%</span>
+              <h3 class="timeline__title">SSC (Matriculation)</h3>
+              <p class="timeline__org"><i class="fa-solid fa-graduation-cap"></i> GHS Toor Kakki, Bannu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CERTIFICATIONS / CONFERENCES & WORKSHOPS
+         EDIT: add formal certificates here as extra cards
+    ========================================================== -->
+    <section id="certifications" class="section certifications">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Professional Development</p>
+        <h2 class="section__title fade-in-up">Certifications, Conferences &amp; Workshops</h2>
+
+        <div class="cert-grid">
+          <div class="cert-card fade-in-up">
+            <div class="cert-card__icon"><i class="fa-solid fa-leaf"></i></div>
+            <h3>Climate Change &amp; Environmental Challenges in KPK</h3>
+            <p class="cert-card__meta">Agriculture University, Peshawar &nbsp;•&nbsp; Nov 2024</p>
+          </div>
+
+          <div class="cert-card fade-in-up">
+            <div class="cert-card__icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Digital Literacy &amp; IT Skills Workshop</h3>
+            <p class="cert-card__meta">Bannu University of Science &amp; Technology &nbsp;•&nbsp; Aug 2024</p>
+          </div>
+
+          <!-- EDIT: placeholder card — replace with a real certification or remove -->
+          <div class="cert-card cert-card--placeholder fade-in-up">
+            <div class="cert-card__icon"><i class="fa-solid fa-plus"></i></div>
+            <h3>Add Your Next Certification</h3>
+            <p class="cert-card__meta">Placeholder — edit or delete this card</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. PROJECTS & VOLUNTEER INITIATIVES
+         EDIT: image, description, tags, and the two action links
+         (GitHub/Live-Demo were replaced with "Report" / "Coverage"
+         links since these are civic campaigns, not software repos —
+         relabel freely to match what you actually want to link to)
+    ========================================================== -->
+    <section id="projects" class="section projects">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Selected Work</p>
+        <h2 class="section__title fade-in-up">Projects &amp; Volunteer Initiatives</h2>
+
+        <div class="project-grid">
+
+          <article class="project-card fade-in-up">
+            <div class="project-card__image">
+              <i class="fa-solid fa-wifi"></i>
+              <!-- EDIT: replace icon with <img src="project1.jpg" alt="..."> -->
+            </div>
+            <div class="project-card__body">
+              <h3>Digital Literacy Awareness Campaign</h3>
+              <span class="project-card__meta"><i class="fa-solid fa-calendar-days"></i> Jan – Apr 2025 &nbsp;•&nbsp; Bannu City, KPK</span>
+              <p>
+                Organized as Volunteer Organizer to raise awareness of digital and IT literacy among
+                underserved communities in Bannu City, coordinating outreach sessions and training material.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Community Outreach</span>
+                <span class="tag">Digital Literacy</span>
+                <span class="tag">Event Coordination</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--small btn--outline"><i class="fa-solid fa-file-lines"></i> Campaign Report</a>
+                <a href="#" class="btn btn--small btn--ghost"><i class="fa-solid fa-photo-film"></i> Media Coverage</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in-up">
+            <div class="project-card__image">
+              <i class="fa-solid fa-dove"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Peace &amp; Awareness Campaign Against Extremism</h3>
+              <span class="project-card__meta"><i class="fa-solid fa-calendar-days"></i> Jan 2026 &nbsp;•&nbsp; Bannu City, KPK</span>
+              <p>
+                Served as Volunteer Speaker delivering talks and facilitating community dialogue sessions
+                aimed at countering extremist narratives and promoting peace-building among youth.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Public Speaking</span>
+                <span class="tag">Peace Building</span>
+                <span class="tag">Youth Engagement</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--small btn--outline"><i class="fa-solid fa-file-lines"></i> Campaign Report</a>
+                <a href="#" class="btn btn--small btn--ghost"><i class="fa-solid fa-photo-film"></i> Media Coverage</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card fade-in-up">
+            <div class="project-card__image">
+              <i class="fa-solid fa-cloud-sun"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Bannu Bachao — Climate Change Awareness Campaign</h3>
+              <span class="project-card__meta"><i class="fa-solid fa-calendar-days"></i> Apr 2025 &nbsp;•&nbsp; Bannu City, KPK</span>
+              <p>
+                Led as Volunteer Leader, sponsored by AKDC Bannu, mobilizing local participation around
+                climate-change awareness and environmental protection initiatives in Bannu City.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag">Climate Advocacy</span>
+                <span class="tag">Team Leadership</span>
+                <span class="tag">Volunteer Coordination</span>
+              </div>
+              <div class="project-card__links">
+                <a href="#" class="btn btn--small btn--outline"><i class="fa-solid fa-file-lines"></i> Campaign Report</a>
+                <a href="#" class="btn btn--small btn--ghost"><i class="fa-solid fa-photo-film"></i> Media Coverage</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. ACHIEVEMENTS
+         EDIT: add/remove badge cards
+    ========================================================== -->
+    <section id="achievements" class="section achievements">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Recognition</p>
+        <h2 class="section__title fade-in-up">Achievements &amp; Awards</h2>
+
+        <div class="achieve-grid">
+          <div class="achieve-card fade-in-up">
+            <div class="achieve-card__badge"><i class="fa-solid fa-trophy"></i></div>
+            <h3>Top 20 — BISE Bannu Board</h3>
+            <p>Matriculation, 2015</p>
+          </div>
+          <div class="achieve-card fade-in-up">
+            <div class="achieve-card__badge"><i class="fa-solid fa-award"></i></div>
+            <h3>Stori Da Pakhtunkhwa Scholarship</h3>
+            <p>Government of Khyber Pakhtunkhwa</p>
+          </div>
+          <div class="achieve-card fade-in-up">
+            <div class="achieve-card__badge"><i class="fa-solid fa-medal"></i></div>
+            <h3>Best Participant</h3>
+            <p>Leadership Workshop, University of Peshawar, 2024</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. SERVICES (derived from skill set)
+         EDIT: wording, icons, and number of services offered
+    ========================================================== -->
+    <section id="services" class="section services">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">How I Can Help</p>
+        <h2 class="section__title fade-in-up">Services</h2>
+
+        <div class="service-grid">
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+            <h3>Political Science Tutoring &amp; Mentorship</h3>
+            <p>Undergraduate lecturing, lesson planning, and one-on-one mentorship in research methodology and academic writing.</p>
+          </div>
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>Research &amp; Academic Writing</h3>
+            <p>Literature reviews, policy analysis, and bilingual (Urdu/English) academic and donor reports.</p>
+          </div>
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+            <h3>NGO Programme Design &amp; Reporting</h3>
+            <p>Planning and donor-facing reporting for vocational and humanitarian development programmes.</p>
+          </div>
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Community Mobilization &amp; Training</h3>
+            <p>Designing and running outreach campaigns, workshops, and grassroots awareness initiatives.</p>
+          </div>
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-microphone-lines"></i></div>
+            <h3>Public Speaking &amp; Facilitation</h3>
+            <p>Keynote talks, panel facilitation, and community dialogue sessions on civic and social issues.</p>
+          </div>
+          <div class="service-card fade-in-up">
+            <div class="service-card__icon"><i class="fa-solid fa-scale-balanced"></i></div>
+            <h3>Conflict Resolution &amp; Peace Building</h3>
+            <p>Facilitating dialogue-based programmes that promote peace, tolerance, and civic cohesion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. CONTACT
+         EDIT: email, phone, address, social links, form action
+    ========================================================== -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <p class="section__eyebrow fade-in-up">Let's Connect</p>
+        <h2 class="section__title fade-in-up">Get In Touch</h2>
+
+        <div class="contact__grid">
+          <div class="contact__info fade-in-up">
+            <a class="contact__item" href="mailto:khangull123455@gmail.com">
+              <i class="fa-solid fa-envelope"></i>
+              <div><strong>Email</strong><span>khangull123455@gmail.com</span></div>
+            </a>
+            <a class="contact__item" href="tel:+923139341486">
+              <i class="fa-solid fa-phone"></i>
+              <div><strong>Phone</strong><span>+92 313 9341486</span></div>
+            </a>
+            <div class="contact__item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div><strong>Address</strong><span>Bannu, Khyber Pakhtunkhwa, Pakistan</span></div>
+            </div>
+
+            <div class="contact__socials">
+              <a href="https://linkedin.com/in/muhammad-asifkhan-b8872926a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <!-- EDIT: add your real profile links, or remove unused icons -->
+              <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+              <a href="#" target="_blank" rel="noopener" aria-label="Academia.edu"><i class="fa-solid fa-graduation-cap"></i></a>
+            </div>
+          </div>
+
+          <!-- Static HTML mailto form — opens the visitor's email client, no backend/JS required -->
+          <form class="contact__form fade-in-up" action="mailto:khangull123455@gmail.com" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+      <div class="site-footer__brand">
+        <span class="navbar__brand-mark">MAK</span>
+        <p>Muhammad Asif Khan<br><span>Political Science Lecturer &amp; Project Manager</span></p>
+      </div>
+
+      <ul class="site-footer__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Initiatives</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="site-footer__socials">
+        <a href="https://linkedin.com/in/muhammad-asifkhan-b8872926a" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:khangull123455@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="tel:+923139341486" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <p class="site-footer__copy">&copy; <span id="year">2026</span> Muhammad Asif Khan. All rights reserved.</p>
+  </footer>
+
+  <!-- =========================================================
+       SCROLL-TO-TOP BUTTON (pure HTML/CSS anchor link)
+  ========================================================== -->
+  <a href="#top" class="scroll-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </a>
+
+</body>
+</html>
