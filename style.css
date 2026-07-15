@@ -164,9 +164,31 @@ p {
 }
 
 .section__title {
+  position: relative;
   font-size: clamp(1.8rem, 3.4vw, 2.6rem);
   margin-bottom: 3rem;
   max-width: 720px;
+  padding-bottom: 20px;
+}
+
+.section__title::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 64px;
+  border-radius: var(--radius-full);
+  background: var(--gradient-accent);
+  animation: growUnderline 1s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: 0.2s;
+}
+
+@supports (animation-timeline: view()) {
+  .section__title::after {
+    animation-timeline: view();
+    animation-range: entry 0% cover 25%;
+  }
 }
 
 /* ===================================================================
@@ -442,6 +464,65 @@ p {
   z-index: 0;
 }
 
+.hero__particles {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero__particles span {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-gold-light);
+  opacity: 0.5;
+  box-shadow: 0 0 10px 2px rgba(230, 200, 92, 0.45);
+  animation: floatParticle 9s ease-in-out infinite;
+}
+
+.hero__particles span:nth-child(1) { top: 18%; left: 8%;  animation-duration: 8s;  animation-delay: 0s;   }
+.hero__particles span:nth-child(2) { top: 62%; left: 14%; animation-duration: 11s; animation-delay: 1.2s; background: var(--color-emerald-light); box-shadow: 0 0 10px 2px rgba(63, 148, 104, 0.4); }
+.hero__particles span:nth-child(3) { top: 32%; left: 46%; animation-duration: 10s; animation-delay: 2.4s; width: 4px; height: 4px; }
+.hero__particles span:nth-child(4) { top: 78%; left: 40%; animation-duration: 7s;  animation-delay: 0.6s; }
+.hero__particles span:nth-child(5) { top: 12%; left: 68%; animation-duration: 12s; animation-delay: 1.8s; background: var(--color-emerald-light); box-shadow: 0 0 10px 2px rgba(63, 148, 104, 0.4); }
+.hero__particles span:nth-child(6) { top: 54%; left: 82%; animation-duration: 9s;  animation-delay: 3s;   width: 5px; height: 5px; }
+.hero__particles span:nth-child(7) { top: 86%; left: 74%; animation-duration: 10.5s; animation-delay: 1s; }
+.hero__particles span:nth-child(8) { top: 42%; left: 92%; animation-duration: 8.5s; animation-delay: 2.2s; width: 4px; height: 4px; }
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px 8px 14px;
+  margin-bottom: 22px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--color-border-strong);
+}
+
+.status-badge__dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-emerald-light);
+  flex-shrink: 0;
+}
+
+.status-badge__dot::after {
+  content: '';
+  position: absolute;
+  inset: -5px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-emerald-light);
+  animation: statusPing 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
 .hero__container {
   position: relative;
   z-index: 1;
@@ -516,41 +597,41 @@ p {
   aspect-ratio: 1 / 1;
 }
 
+.hero__portrait-glow {
+  position: absolute;
+  inset: -30px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201, 162, 39, 0.35) 0%, rgba(47, 111, 78, 0.18) 45%, transparent 72%);
+  filter: blur(6px);
+  animation: pulseGlow 4.5s ease-in-out infinite;
+  z-index: 0;
+}
+
 .hero__portrait-ring {
   position: absolute;
   inset: -14px;
   border-radius: 50%;
   border: 1.5px dashed var(--color-border-strong);
   animation: spin 40s linear infinite;
+  z-index: 1;
 }
 
-.hero__portrait-placeholder {
+.hero__portrait-img {
+  position: relative;
+  z-index: 2;
   width: 100%;
   height: 100%;
+  object-fit: cover;
   border-radius: 50%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  text-align: center;
-  padding: 20px;
-  background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
-  border: 1px solid var(--color-border-strong);
+  border: 3px solid var(--color-surface);
+  outline: 1px solid var(--color-border-strong);
   box-shadow: var(--shadow-lg);
+  transition: transform var(--transition-med), box-shadow var(--transition-med);
 }
 
-.hero__portrait-placeholder i {
-  font-size: 3.4rem;
-  color: var(--color-gold-light);
-}
-
-.hero__portrait-placeholder span {
-  font-size: 0.78rem;
-  color: var(--color-text-faint);
-  letter-spacing: 0.03em;
+.hero__portrait:hover .hero__portrait-img {
+  transform: scale(1.035) translateY(-4px);
+  box-shadow: var(--shadow-lg), var(--shadow-gold-glow);
 }
 
 .hero__scroll-cue {
@@ -1351,6 +1432,26 @@ p {
   to { transform: rotate(360deg); }
 }
 
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50%      { opacity: 0.9;  transform: scale(1.06); }
+}
+
+@keyframes floatParticle {
+  0%, 100% { transform: translate(0, 0); opacity: 0.35; }
+  50%      { transform: translate(14px, -22px); opacity: 0.9; }
+}
+
+@keyframes statusPing {
+  0%   { transform: scale(1);   opacity: 0.8; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@keyframes growUnderline {
+  from { width: 0; }
+  to   { width: 64px; }
+}
+
 @keyframes scrollCue {
   0%   { opacity: 1; top: 8px; }
   70%  { opacity: 0; top: 22px; }
@@ -1371,7 +1472,54 @@ p {
 }
 
 /* ===================================================================
-   21. RESPONSIVE BREAKPOINTS
+   21. SHINE-SWEEP HOVER EFFECT (shared across all cards)
+=================================================================== */
+.stat-card,
+.about__fact,
+.timeline__card,
+.cert-card,
+.project-card,
+.achieve-card,
+.service-card,
+.contact__item {
+  position: relative;
+  overflow: hidden;
+}
+
+.stat-card::before,
+.about__fact::before,
+.timeline__card::before,
+.cert-card::before,
+.project-card::before,
+.achieve-card::before,
+.service-card::before,
+.contact__item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -160%;
+  width: 55%;
+  height: 100%;
+  background: linear-gradient(115deg, transparent, rgba(255, 255, 255, 0.09), transparent);
+  transform: skewX(-18deg);
+  transition: left 0.75s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.stat-card:hover::before,
+.about__fact:hover::before,
+.timeline__card:hover::before,
+.cert-card:hover::before,
+.project-card:hover::before,
+.achieve-card:hover::before,
+.service-card:hover::before,
+.contact__item:hover::before {
+  left: 160%;
+}
+
+/* ===================================================================
+   22. RESPONSIVE BREAKPOINTS
 =================================================================== */
 
 /* ---- Tablet (≤ 1024px) ---- */
